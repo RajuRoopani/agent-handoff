@@ -1,0 +1,4 @@
+node_modules/
+.agent-handoffs/
+*.log
+.DS_Store

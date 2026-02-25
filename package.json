@@ -1,0 +1,37 @@
+{
+  "name": "agent-handoff",
+  "version": "1.0.0",
+  "description": "Preserve and inject context across Claude Code sessions. Never re-explain your codebase again.",
+  "type": "module",
+  "bin": {
+    "agent-handoff": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test src/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "claude-code",
+    "ai-agent",
+    "context",
+    "handoff",
+    "memory",
+    "developer-tools"
+  ],
+  "files": [
+    "src/",
+    "hooks/",
+    ".claude/",
+    "install.sh"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RajuRoopani/agent-handoff"
+  }
+}
